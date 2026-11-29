@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="ic_background">#111D30</color>
+
+    <color name="ic_foreground">#F5F5F2</color>
+
+    <color name="glass_blue">#293C58</color>
+
+</resources>
